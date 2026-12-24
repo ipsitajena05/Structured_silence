@@ -1,0 +1,40 @@
+# Data sources (pinned commits), speaker mapping and split sizes.
+sources:
+  covid:
+    file: data/processed/final_300_conversations.csv
+  aci:
+    repo: https://github.com/wyim/aci-bench.git
+    commit: b909b2bb9cf1d19de08df15cddde7bd0179665e4
+    files:  # orig_split: path
+      train: data/challenge_data/train.csv
+      valid: data/challenge_data/valid.csv
+      test1: data/challenge_data/clinicalnlp_taskB_test1.csv
+      test2: data/challenge_data/clinicalnlp_taskC_test2.csv
+      test3: data/challenge_data/clef_taskC_test3.csv
+  mts:
+    repo: https://github.com/abachaa/MTS-Dialog.git
+    commit: 3ff0801933608d6f570468c13125125fb5cabdea
+    files:
+      train: Main-Dataset/MTS-Dialog-TrainingSet.csv
+      valid: Main-Dataset/MTS-Dialog-ValidationSet.csv
+      test1: Main-Dataset/MTS-Dialog-TestSet-1-MEDIQA-Chat-2023.csv
+      test2: Main-Dataset/MTS-Dialog-TestSet-2-MEDIQA-Sum-2023.csv
+
+# Every speaker label found in the raw files, typos included. An unlisted label stops the build.
+speakers:
+  patient: patient
+  doctor: doctor
+  doctor_2: doctor
+  docotr_2: doctor
+  guest_clinician: doctor
+  guest_clinican: doctor
+  patient_guest: patient
+  guest_family: patient
+  guest_family_1: patient
+  guest_family_2: patient
+  guest_family2: patient
+  gest_family: patient
+
+splits:
+  seed: 42
+  covid_dev: 40  # the other 250 - pilot dialogues go to test
