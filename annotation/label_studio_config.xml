@@ -1,0 +1,33 @@
+<View>
+  <Header value="$dialogue_id" size="4"/>
+  <ParagraphLabels name="category" toName="dialogue">
+    <Label value="fear" background="#d64545"/>
+    <Label value="anxiety_worry" background="#d9822b"/>
+    <Label value="sadness" background="#4a6fa5"/>
+    <Label value="frustration_anger" background="#b0413e"/>
+    <Label value="pain_distress" background="#8e44ad"/>
+    <Label value="care_uncertainty" background="#2a9d8f"/>
+    <Label value="embarrassment_shame" background="#c2578f"/>
+    <Label value="relief" background="#5a9e3f"/>
+    <Label value="other" background="#777777"/>
+  </ParagraphLabels>
+  <View style="display:flex; gap:24px">
+  <View style="flex:3; max-height:75vh; overflow-y:auto">
+  <Paragraphs name="dialogue" value="$turns" layout="dialogue" nameKey="speaker" textKey="text"/>
+  </View>
+  <View style="flex:2">
+  <Header value="T: how strongly the span expresses the emotion" size="5"/>
+  <Choices name="raw_T" toName="dialogue" perRegion="true" choice="single-radio" showInline="true" required="true" requiredMessage="Rate T"><Choice value="0"/><Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/></Choices>
+  <Header value="I_T: undecidable, leaning towards present" size="5"/>
+  <Choices name="raw_I_T" toName="dialogue" perRegion="true" choice="single-radio" showInline="true" required="true" requiredMessage="Rate I_T"><Choice value="0"/><Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/></Choices>
+  <Header value="I_F: undecidable, leaning towards absent (played down)" size="5"/>
+  <Choices name="raw_I_F" toName="dialogue" perRegion="true" choice="single-radio" showInline="true" required="true" requiredMessage="Rate I_F"><Choice value="0"/><Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/></Choices>
+  <Header value="F: how strongly the span denies the emotion" size="5"/>
+  <Choices name="raw_F" toName="dialogue" perRegion="true" choice="single-radio" showInline="true" required="true" requiredMessage="Rate F"><Choice value="0"/><Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/></Choices>
+  <Header value="Target: the symptom, test, drug or procedure it is about (blank if none)" size="5"/>
+  <TextArea name="target" toName="dialogue" perRegion="true" maxSubmissions="1" editable="true"/>
+  <Header value="Note (needed for 'other')" size="5"/>
+  <TextArea name="note" toName="dialogue" perRegion="true" maxSubmissions="1" editable="true"/>
+  </View>
+  </View>
+</View>

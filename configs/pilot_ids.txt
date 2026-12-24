@@ -1,0 +1,36 @@
+# Pilot: 10 dialogues per source, never used in dev or test.
+# Chosen by reading, not at random: a random draw has too few hedged cues to measure
+# I_T / I_F agreement. ACI-Bench and MTS-Dialog come from their training sets.
+# COVID: 5 with affect, 5 picked at random from the rest
+covid-0039
+covid-0044
+covid-0085
+covid-0148
+covid-0268
+covid-0010
+covid-0038
+covid-0088
+covid-0200
+covid-0234
+# ACI-Bench: 7 with affect or hedging, 3 plain
+aci-0009
+aci-0030
+aci-0048
+aci-0055  # a relative speaks too
+aci-0058
+aci-0062
+aci-0084
+aci-0033
+aci-0038
+aci-0060
+# MTS-Dialog: 7 with affect or hedging, 3 plain
+mts-0339
+mts-0377
+mts-0424
+mts-0874
+mts-0885
+mts-1096
+mts-1138
+mts-0004
+mts-0605
+mts-0951
